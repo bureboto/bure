@@ -160,7 +160,7 @@ export default function ThumbGenerator() {
 
       {/* Preview */}
       <div className="flex flex-col gap-2">
-        <div className="relative aspect-video w-full overflow-hidden rounded-lg bg-black/5">
+        <div className="relative aspect-video w-full overflow-hidden rounded-lg border border-black/15 bg-black/5">
           {preview && (
             // eslint-disable-next-line @next/next/no-img-element
             <img
