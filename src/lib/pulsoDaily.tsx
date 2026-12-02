@@ -301,8 +301,8 @@ export function PulsoDaily({ data, assets }: { data: DailyData; assets: DailyAss
         </div>
       </div>
 
-      {/* ───── Body */}
-      <div style={{ position: "absolute", left: 0, top: 199.17, width: 1080, display: "flex", flexDirection: "column" }}>
+      {/* ───── Body ("Frame 126": x 0, y 180.17) */}
+      <div style={{ position: "absolute", left: 0, top: 180.17, width: 1080, display: "flex", flexDirection: "column" }}>
         {/* 1 · USDMXN */}
         <div style={{ display: "flex", padding: "24px 80px", width: 1080 }}>
           <div style={{ display: "flex", alignItems: "flex-end", justifyContent: "space-between", width: 920 }}>
