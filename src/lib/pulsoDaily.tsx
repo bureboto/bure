@@ -443,7 +443,7 @@ export function PulsoDaily({ data, assets }: { data: DailyData; assets: DailyAss
                       flexDirection: "column",
                       paddingRight: 32,
                       fontSize: 24,
-                      lineHeight: 1.2,
+                      lineHeight: 1.1, // Figma: 24px / 1.1 (reduced from 1.2)
                       letterSpacing: ls(24),
                     }}
                   >
