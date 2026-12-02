@@ -68,7 +68,7 @@ export type TitleLine = Run[];
 
 const widths = metrics as { regular: Record<string, number>; bold: Record<string, number> };
 
-function runWidth(text: string, bold: boolean, size: number) {
+export function runWidth(text: string, bold: boolean, size: number) {
   const table = bold ? widths.bold : widths.regular;
   let em = 0;
   for (const ch of text) em += table[ch] ?? 0.6;
