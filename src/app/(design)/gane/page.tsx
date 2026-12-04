@@ -1,7 +1,7 @@
 import type { ReactNode } from "react";
 import ContentGrid from "@/components/ContentGrid";
 import ProjectCard from "@/components/ProjectCard";
-import { HeroIntro, HeroLead, HeroMeta } from "@/components/caseStudy/Hero";
+import { HeroIntro, HeroLead } from "@/components/caseStudy/Hero";
 import {
   JumboTitle,
   Subtitle24,
@@ -89,7 +89,8 @@ const conditions = [
   "El sitio web incluye diseño y desarrollo; hosting y dominio no están incluidos.",
   "El contenido (textos, fotografía y datos del deck) lo proporciona el cliente.",
   "Cualquier pieza fuera de este alcance se cotiza aparte.",
-  "Los precios están en dólares estadounidenses y no incluyen IVA.",
+  "Los precios están en dólares estadounidenses.",
+  "Si necesitas factura, se agrega el 16% de IVA.",
   "Vigencia de la propuesta: 15 días a partir de su fecha.",
 ];
 
@@ -134,13 +135,6 @@ export default function GanePage() {
               recibir retroalimentación.
             </BodyText>
           </HeroIntro>
-          <HeroMeta
-            items={[
-              { label: "Cliente", value: "Gane" },
-              { label: "Duración", value: "4 a 6 semanas" },
-              { label: "Inversión", value: "4,000 USD + IVA" },
-            ]}
-          />
         </div>
         <div className="hidden flex-1 md:block" />
       </div>
@@ -171,7 +165,7 @@ export default function GanePage() {
                     {phase.deliverables}
                   </BodyText>
                 )}
-                <p className="text-[11px] text-[#6e6e73]">{phase.time}</p>
+                <FocusText>{phase.time}</FocusText>
               </div>
             </div>
           ))}
@@ -211,7 +205,7 @@ export default function GanePage() {
         <div className="flex flex-col gap-10 md:flex-row md:gap-20">
           <div className="flex flex-1 flex-col gap-4">
             <p className="text-[48px] font-bold leading-none text-[#1d1d1d]">4,000 USD</p>
-            <FocusText>+ IVA, por el paquete completo.</FocusText>
+            <FocusText>Por el paquete completo.</FocusText>
           </div>
           <div className="flex flex-1 flex-col">
             {payments.map((p) => (

@@ -12,13 +12,17 @@ const navLinks = [
   { href: "/projects", label: "Projects" },
 ];
 
-function NavLinks({ className = "" }: { className?: string }) {
+/** Client proposal pages (e.g. /gane): header keeps only logo, nav and language; links open in a new tab so the proposal stays open. */
+const PROPOSAL_PATHS = ["/gane"];
+
+function NavLinks({ className = "", newTab = false }: { className?: string; newTab?: boolean }) {
   return (
     <>
       {navLinks.map(({ href, label }) => (
         <Link
           key={href}
           href={href}
+          {...(newTab ? { target: "_blank", rel: "noreferrer" } : {})}
           className={`font-['Helvetica'] text-[16px] tracking-[0.16px] text-[#111] ${className}`}
         >
           <LangLetters text={label} letterClassName="underline underline-offset-2" />
@@ -52,32 +56,36 @@ function LinkedInIcon() {
  */
 export default function HeaderContent() {
   const pathname = usePathname();
-  const showCV = !pathname.startsWith("/elpulsodelasdivisas");
+  const isProposal = PROPOSAL_PATHS.some((p) => pathname === p || pathname.startsWith(`${p}/`));
+  const showCV = !pathname.startsWith("/elpulsodelasdivisas") && !isProposal;
+  const showLinkedIn = !isProposal;
   const [menuOpen, setMenuOpen] = useState(false);
 
   return (
     <>
       <div className="relative flex h-[56px] items-center justify-between min-[1080px]:h-[72px]">
-        <Link href="/home" aria-label="Bure">
+        <Link href="/home" aria-label="Bure" {...(isProposal ? { target: "_blank", rel: "noreferrer" } : {})}>
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img src="/logo.svg" alt="Bure" width={77} height={20} />
         </Link>
 
         {/* Desktop nav */}
         <div className="hidden items-center gap-4 min-[1080px]:flex">
-          <NavLinks />
+          <NavLinks newTab={isProposal} />
           {showCV && (
             <CVLink className="rounded px-4 py-2 text-[16px] tracking-[0.16px] border border-black" />
           )}
-          <a
-            href="https://www.linkedin.com/in/bureboto/"
-            target="_blank"
-            rel="noreferrer"
-            aria-label="LinkedIn"
-            className="opacity-70 transition-opacity hover:opacity-100"
-          >
-            <LinkedInIcon />
-          </a>
+          {showLinkedIn && (
+            <a
+              href="https://www.linkedin.com/in/bureboto/"
+              target="_blank"
+              rel="noreferrer"
+              aria-label="LinkedIn"
+              className="opacity-70 transition-opacity hover:opacity-100"
+            >
+              <LinkedInIcon />
+            </a>
+          )}
           <LanguageSwitch />
         </div>
 
@@ -108,21 +116,23 @@ export default function HeaderContent() {
         <div className="overflow-hidden">
           <div className="flex items-start justify-between gap-4 p-4">
             <div className="flex flex-col items-start gap-4">
-              <NavLinks />
+              <NavLinks newTab={isProposal} />
             </div>
             <div className="flex items-center gap-4">
               {showCV && (
                 <CVLink className="rounded px-4 py-2 text-[16px] tracking-[0.16px] border border-black" />
               )}
-              <a
-                href="https://www.linkedin.com/in/bureboto/"
-                target="_blank"
-                rel="noreferrer"
-                aria-label="LinkedIn"
-                className="opacity-70 transition-opacity hover:opacity-100"
-              >
-                <LinkedInIcon />
-              </a>
+              {showLinkedIn && (
+                <a
+                  href="https://www.linkedin.com/in/bureboto/"
+                  target="_blank"
+                  rel="noreferrer"
+                  aria-label="LinkedIn"
+                  className="opacity-70 transition-opacity hover:opacity-100"
+                >
+                  <LinkedInIcon />
+                </a>
+              )}
               <LanguageSwitch />
             </div>
           </div>
