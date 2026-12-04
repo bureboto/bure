@@ -45,14 +45,14 @@ const phases: Phase[] = [
     number: "02",
     title: "Templates de presentación",
     focus:
-      "Templates con la estructura y el estilo de Gane, listos para que el equipo vacíe su información, por ejemplo el deck para la ronda de inversión.",
+      "Templates con la estructura y el estilo de Gane, diseñados con el contenido de su deck para la ronda de inversión.",
     items: [
       "Templates de presentación editables.",
-      "Pase final de diseño al deck una vez que tenga contenido.",
+      "Deck de inversión diseñado con su contenido.",
       "1 ronda de ajustes.",
     ],
     deliverables: "Templates de presentación editables en Figma.",
-    time: "Semana 3, y el pase final al recibir contenido",
+    time: "Semana 3",
   },
   {
     number: "03",
@@ -74,10 +74,9 @@ const phases: Phase[] = [
 const schedule = [
   { week: "1", phase: "Moodboard y propuestas de logotipo", result: "Dirección de marca y 2 logotipos" },
   { week: "2", phase: "Ajustes y brand kit", result: "Brand kit en PDF y archivos del logo" },
-  { week: "3", phase: "Templates de presentación", result: "Templates listos para llenar" },
+  { week: "3", phase: "Templates de presentación con el contenido del deck", result: "Templates y deck de inversión" },
   { week: "3–4", phase: "Templates para social media", result: "Post, carrusel y story" },
   { week: "4–6", phase: "Diseño y desarrollo de gane.com", result: "Sitio de hasta 5 páginas, responsivo" },
-  { week: "Al recibir contenido", phase: "Pase final de diseño al deck", result: "Deck de inversión pulido" },
 ];
 
 const payments = [
@@ -119,7 +118,7 @@ export default function GanePage() {
   return (
     <ContentGrid className="flex flex-col gap-0 pb-24">
       <div className="flex flex-col gap-4 pt-6">
-        <div className="flex items-center gap-2 flex-wrap">
+        <div className="flex items-baseline gap-2 flex-wrap">
           <h1 className="text-[48px] font-bold leading-none text-[#1d1d1d]">Gane</h1>
           <p className="text-[21px] text-[#6e6e73]">
             / <span className="text-[#1d1d1d]">Propuesta</span>
@@ -169,7 +168,7 @@ export default function GanePage() {
                     {phase.deliverables}
                   </BodyText>
                 )}
-                <FocusText>{phase.time}</FocusText>
+                <p className="text-[16px] italic tracking-[0.16px] text-[#6e6e73]">{phase.time}</p>
               </div>
             </div>
           ))}
