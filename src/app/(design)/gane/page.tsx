@@ -221,7 +221,7 @@ export default function GanePage() {
         </div>
       </Section>
 
-      <Section title="Condiciones">
+      <Section title="Notas">
         <ContentBorderedItem>
           <ul className="flex max-w-3xl flex-col gap-2 text-[16px] tracking-[0.16px] text-[#6e6e73]">
             {conditions.map((c) => (
