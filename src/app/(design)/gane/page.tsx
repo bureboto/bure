@@ -51,6 +51,7 @@ const phases: Phase[] = [
       "Pase final de diseño al deck una vez que tenga contenido.",
       "1 ronda de ajustes.",
     ],
+    deliverables: "Templates de presentación editables en Figma.",
     time: "Semana 3, y el pase final al recibir contenido",
   },
   {
@@ -58,6 +59,7 @@ const phases: Phase[] = [
     title: "Templates para social media",
     focus: "Plantillas editables alineadas al brand kit, dos variantes de cada formato.",
     items: ["Post (2 variantes).", "Carrusel (2 variantes).", "Story (2 variantes).", "1 ronda de ajustes."],
+    deliverables: "Templates editables en Figma.",
     time: "Semanas 3 y 4",
   },
   {
@@ -85,13 +87,14 @@ const payments = [
 
 const conditions = [
   "Cada entregable (logotipo, presentaciones, social media y sitio web) incluye 1 ronda de ajustes; rondas adicionales se cotizan por separado.",
-  "Las revisiones del cliente se entregan en un máximo de 48 horas hábiles para mantener el plazo.",
+  "Para cumplir el plazo, te pido retroalimentación en 48 horas hábiles.",
   "El sitio web incluye diseño y desarrollo; hosting y dominio no están incluidos.",
   "El contenido (textos, fotografía y datos del deck) lo proporciona el cliente.",
   "Cualquier pieza fuera de este alcance se cotiza aparte.",
   "Los precios están en dólares estadounidenses.",
   "Si necesitas factura, se agrega el 16% de IVA.",
-  "Vigencia de la propuesta: 15 días a partir de su fecha.",
+  "Al liquidar, todos los derechos y archivos fuente pasan a Gane.",
+  "Vigencia de la propuesta: 15 días a partir del 4 de diciembre de 2026.",
 ];
 
 /** Section wrapper: full-bleed divider, jumbo title (52px on phones so "Condiciones" fits 390px, 80px desktop), then content. */
@@ -122,6 +125,7 @@ export default function GanePage() {
             / <span className="text-[#1d1d1d]">Propuesta</span>
           </p>
         </div>
+        <p className="text-[11px] text-[#6e6e73]">4 de diciembre de 2026</p>
       </div>
 
       {/* Hero */}
