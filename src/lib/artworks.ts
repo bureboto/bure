@@ -1,7 +1,7 @@
 // Piezas individuales para la sección Pieces — vaciado desde la hoja de
 // cálculo "Piezas bure" (Google Sheets). Por ahora son solo de consulta:
 // no hay página de detalle ("+ Info" manda a contacto). Las fotos viven en
-// public/archive/Pieces Bure; las piezas sin foto siguen con el placeholder gris.
+// public/archive/Pieces Bure; las piezas sin foto quedan con fondo blanco.
 export type Artwork = {
   id: string;
   title: string;
@@ -10,7 +10,7 @@ export type Artwork = {
   dimensions: string;
   detail?: string;
   price?: string;
-  // ruta de la foto en /public; sin foto se muestra el placeholder gris
+  // ruta de la foto en /public; sin foto se muestra el recuadro blanco
   image?: string;
   moreHref?: string;
 };
@@ -103,14 +103,6 @@ export const artworks: Artwork[] = [
     moreHref: CONTACT_HREF,
   },
   {
-    id: "a9",
-    title: "Espacio",
-    year: 2023,
-    medium: "Acrilico sobre tela",
-    dimensions: "",
-    moreHref: CONTACT_HREF,
-  },
-  {
     id: "a10",
     title: "Portal Mirror 1.0",
     year: 2024,
@@ -126,6 +118,7 @@ export const artworks: Artwork[] = [
     medium: "Risografía 3 tintas, Papel Antique Vellum 216 gsm.",
     dimensions: "28x39cm",
     price: "$ 600.00",
+    image: `${IMG}Piece_Bure_Bure_x_Phon.jpg`,
     moreHref: CONTACT_HREF,
   },
   {

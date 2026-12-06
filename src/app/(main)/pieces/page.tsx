@@ -8,8 +8,8 @@ function ArtworkCard({ artwork, delay }: { artwork: (typeof artworks)[number]; d
   return (
     <Block delay={delay} duration={400} className="flex flex-col gap-2">
       {/* La foto toma el 100% del alto del contenedor, ancho proporcional,
-          centrada horizontalmente. Sin foto queda el dummy gris. */}
-      <div className="flex h-[280px] w-full justify-center overflow-hidden bg-[#f0f0f5] lg:h-[350px]">
+          centrada horizontalmente. Sin foto queda el recuadro blanco. */}
+      <div className="flex h-[280px] w-full justify-center overflow-hidden bg-[#ffffff] lg:h-[350px]">
         {artwork.image && (
           // eslint-disable-next-line @next/next/no-img-element
           <img
