@@ -4,6 +4,14 @@ import { artworks } from "@/lib/artworks";
 import { LangText } from "@/lib/langTransition";
 import { RevealProvider, Block } from "@/lib/reveal";
 
+// Orden de la grilla: del más barato al más caro. Las piezas sin precio
+// van al final; los empates conservan el orden de la hoja de cálculo.
+function priceValue(price?: string) {
+  const n = price ? Number(price.replace(/[^0-9.]/g, "")) : NaN;
+  return Number.isFinite(n) && n > 0 ? n : Infinity;
+}
+const sortedArtworks = [...artworks].sort((a, b) => priceValue(a.price) - priceValue(b.price));
+
 function ArtworkCard({ artwork, delay }: { artwork: (typeof artworks)[number]; delay: number }) {
   return (
     <Block delay={delay} duration={400} className="flex flex-col gap-2">
@@ -54,7 +62,7 @@ export default function PiecesPage() {
         </Block>
 
         <div className="grid flex-1 grid-cols-2 gap-x-2 gap-y-10 lg:grid-cols-4">
-          {artworks.map((artwork, i) => (
+          {sortedArtworks.map((artwork, i) => (
             <ArtworkCard key={artwork.id} artwork={artwork} delay={120 + i * 60} />
           ))}
         </div>
