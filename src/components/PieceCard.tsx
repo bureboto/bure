@@ -1,7 +1,12 @@
 import Image from "next/image";
 import type { Piece } from "@/lib/pieces";
+import { useLanguage } from "@/lib/LanguageContext";
+import { LangText, useDelayedLanguage } from "@/lib/langTransition";
 
 export default function PieceCard({ piece }: { piece: Piece }) {
+  const { language } = useLanguage();
+  const displayLanguage = useDelayedLanguage(language);
+  const caption = displayLanguage === "en" ? piece.captionEn ?? piece.caption : piece.caption;
   const isGif = piece.file.toLowerCase().endsWith(".gif");
   const mediaClassName = "absolute inset-0 w-full h-full object-cover transition-opacity group-hover:opacity-95";
 
@@ -40,8 +45,10 @@ export default function PieceCard({ piece }: { piece: Piece }) {
       </div>
       <div className="mt-2 pb-8">
         <div className="text-xs text-black/60">{piece.dateLabel}</div>
-        {piece.caption && (
-          <div className="text-xs text-black/60 mt-1">{piece.caption}</div>
+        {caption && (
+          <div className="text-xs text-black/60 mt-1">
+            <LangText>{caption}</LangText>
+          </div>
         )}
       </div>
     </div>
