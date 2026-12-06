@@ -1,0 +1,242 @@
+// Piezas individuales para la sección Pieces — vaciado desde la hoja de
+// cálculo "Piezas bure" (Google Sheets). Por ahora son solo de consulta:
+// no hay página de detalle ("+ Info" manda a contacto). Las fotos viven en
+// public/archive/Pieces Bure; las piezas sin foto siguen con el placeholder gris.
+export type Artwork = {
+  id: string;
+  title: string;
+  year: number;
+  medium: string;
+  dimensions: string;
+  detail?: string;
+  price?: string;
+  // ruta de la foto en /public; sin foto se muestra el placeholder gris
+  image?: string;
+  moreHref?: string;
+};
+
+// moreHref: manda a contacto por ahora (CTA temporal) hasta que la
+// tienda de Shopify esté lista y cada pieza tenga su propio link.
+const CONTACT_HREF = "mailto:bureboto@gmail.com";
+const IMG = "/archive/Pieces Bure/";
+
+export const artworks: Artwork[] = [
+  {
+    id: "a1",
+    title: "Vistazo al charco",
+    year: 2026,
+    medium: "Acrilico sobre tela",
+    dimensions: "60x50cm",
+    detail: "Marco de acrilico 3mm",
+    price: "$ 10,000.00",
+    image: `${IMG}Piece_Bure_VistazoCharco.jpg`,
+    moreHref: CONTACT_HREF,
+  },
+  {
+    id: "a2",
+    title: "Reliquia 002",
+    year: 2025,
+    medium: "Acrilico sobre MDF 1.2cm",
+    dimensions: "1.10x1.10m",
+    price: "$ 12,000.00",
+    image: `${IMG}Piece_Bure_Reliquia.jpg`,
+    moreHref: CONTACT_HREF,
+  },
+  {
+    id: "a3",
+    title: "Día de parque",
+    year: 2025,
+    medium: "Acrilico sobre tela",
+    dimensions: "40x50cm",
+    price: "$ 8,000.00",
+    image: `${IMG}Piece_Bure_TiradoEnElPasto.jpg`,
+    moreHref: CONTACT_HREF,
+  },
+  {
+    id: "a4",
+    title: "Expresion de mi mismo",
+    year: 2025,
+    medium: "Acrilico sobre tela",
+    dimensions: "1.00x1.50m",
+    detail: "Enmarcado",
+    price: "$ 30,000.00",
+    image: `${IMG}Piece_Bure_ExpresionMyselft.jpg`,
+    moreHref: CONTACT_HREF,
+  },
+  {
+    id: "a5",
+    title: "Florero 001",
+    year: 2026,
+    medium: "Acrilico sobre tela",
+    dimensions: "80x80cm",
+    price: "$ 20,000.00",
+    image: `${IMG}Piece_Bure_Florero.jpg`,
+    moreHref: CONTACT_HREF,
+  },
+  {
+    id: "a6",
+    title: "Daed",
+    year: 2025,
+    medium: "Acrilico sobre tela",
+    dimensions: "90 x 1.50m",
+    image: `${IMG}Piece_Bure_Daed.jpg`,
+    moreHref: CONTACT_HREF,
+  },
+  {
+    id: "a7",
+    title: "Bure x Nie",
+    year: 2024,
+    medium: "Risografía 2 tintas",
+    dimensions: "20.5 x 27cm. 21.5 x 14.5cm. 12.5 x 12.5cm.",
+    detail: "Kit de 3 prints",
+    price: "$ 600.00",
+    image: `${IMG}Piece_Bure_Bure_x_Nie.jpg`,
+    moreHref: CONTACT_HREF,
+  },
+  {
+    id: "a8",
+    title: "Layered Mirror – Acrylic 002",
+    year: 2024,
+    medium: "Acrilico con aluminio",
+    dimensions: "1.3mx.77m",
+    image: `${IMG}Piece_Bure_Layered Mirror_002.jpg`,
+    moreHref: CONTACT_HREF,
+  },
+  {
+    id: "a9",
+    title: "Espacio",
+    year: 2023,
+    medium: "Acrilico sobre tela",
+    dimensions: "",
+    moreHref: CONTACT_HREF,
+  },
+  {
+    id: "a10",
+    title: "Portal Mirror 1.0",
+    year: 2024,
+    medium: "Espejo con MDF",
+    dimensions: ".80x1.20m",
+    image: `${IMG}Piece_Bure_Portal Mirror.jpg`,
+    moreHref: CONTACT_HREF,
+  },
+  {
+    id: "a11",
+    title: "Bure x Phon",
+    year: 2024,
+    medium: "Risografía 3 tintas, Papel Antique Vellum 216 gsm.",
+    dimensions: "28x39cm",
+    price: "$ 600.00",
+    moreHref: CONTACT_HREF,
+  },
+  {
+    id: "a12",
+    title: "Mahou – Miércoles",
+    year: 2022,
+    medium: "Acrilico sobre tela",
+    dimensions: "60x80cm",
+    image: `${IMG}Piece_Bure_Mahou_Miercoles.jpg`,
+    moreHref: CONTACT_HREF,
+  },
+  {
+    id: "a13",
+    title: "Mahou – Jueves",
+    year: 2022,
+    medium: "Acrilico sobre tela",
+    dimensions: "80x60cm",
+    image: `${IMG}Piece_Bure_Mahou_Jueves.jpg`,
+    moreHref: CONTACT_HREF,
+  },
+  {
+    id: "a14",
+    title: "Mahou – Viernes",
+    year: 2022,
+    medium: "Acrilico sobre tela",
+    dimensions: "80x120cm",
+    image: `${IMG}Piece_Bure_Mahou_Viernes.jpg`,
+    moreHref: CONTACT_HREF,
+  },
+  {
+    id: "a15",
+    title: "B-Drop",
+    year: 2022,
+    medium: "Alfombra",
+    dimensions: "80x90cm",
+    image: `${IMG}Piece_Bure_B-Drop.jpg`,
+    moreHref: CONTACT_HREF,
+  },
+  {
+    id: "a16",
+    title: "No name",
+    year: 2022,
+    medium: "Acrilico sobre tela",
+    dimensions: "43x28cm Ovalo",
+    image: `${IMG}Piece_Bure_No_Name.jpg`,
+    moreHref: CONTACT_HREF,
+  },
+  {
+    id: "a23",
+    title: "The Wave",
+    year: 2023,
+    medium: "Acrilico sobre tela",
+    dimensions: "100x150cm",
+    image: `${IMG}Piece_Bure_Wave.jpg`,
+    moreHref: CONTACT_HREF,
+  },
+  {
+    id: "a17",
+    title: "Paisaje",
+    year: 2022,
+    medium: "Acrilico sobre hoja de algohodon",
+    dimensions: "9x12\"",
+    price: "$ 8,000.00",
+    image: `${IMG}Piece_Bure_Landscape.jpg`,
+    moreHref: CONTACT_HREF,
+  },
+  {
+    id: "a18",
+    title: "Mas allá del muro",
+    year: 2021,
+    medium: "Impresion sobre tela",
+    dimensions: "1.50x1.50m",
+    image: `${IMG}Piece_Bure_Beyond.jpg`,
+    moreHref: CONTACT_HREF,
+  },
+  {
+    id: "a19",
+    title: "Topical metal",
+    year: 2021,
+    medium: "Aerosol sobre MDF",
+    dimensions: "73x100cm",
+    image: `${IMG}Piece_Bure_TropicalMetal.jpg`,
+    moreHref: CONTACT_HREF,
+  },
+  {
+    id: "a20",
+    title: "Bronce",
+    year: 2021,
+    medium: "Acrilico sobre MDF y base de madera",
+    dimensions: "1.10x.80m",
+    price: "$ 20,000.00",
+    image: `${IMG}Piece_Bure_Bronce.jpg`,
+    moreHref: CONTACT_HREF,
+  },
+  {
+    id: "a21",
+    title: "1.1.2",
+    year: 2019,
+    medium: "Acrilico sobre tela",
+    dimensions: "",
+    image: `${IMG}Piece_Bure_1.1.2.jpg`,
+    moreHref: CONTACT_HREF,
+  },
+  {
+    id: "a22",
+    title: "Socceramic",
+    year: 2018,
+    medium: "Serigrafía a 3 tintas, seriado 50 piezas",
+    dimensions: "40x60cm",
+    price: "$ 300.00",
+    image: `${IMG}Piece_Bure_Socceramic.jpg`,
+    moreHref: CONTACT_HREF,
+  },
+];
