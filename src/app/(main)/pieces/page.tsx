@@ -36,6 +36,8 @@ function ArtworkCard({ artwork, delay }: { artwork: (typeof artworks)[number]; d
           <div className="lg:flex-1">
             <p>{artwork.medium}</p>
             {artwork.dimensions && <p>{artwork.dimensions}</p>}
+            {/* Precio debajo de las especificaciones, separado 16px y en itálica */}
+            {artwork.price && <p className="mt-4 italic">{artwork.price}</p>}
           </div>
         </div>
         {artwork.moreHref && (
