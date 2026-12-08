@@ -3,8 +3,8 @@
 export const yearIntros: Record<number, { es: [string, string]; en: [string, string] }> = {
   2026: {
     es: [
-      "Este año he comenzó a explorar un poco mas en la naturaleza, en sus formas, texturas y patrones que forman, he prestamos mas atención de lo usual a percibir esas formas organiza e imperfectas de la formas, aplicándolas a mi obra, disfrutando un poco mas sobre el error, esos trazos imperfectos y esos errores que le dan mayor autenticidad a cada cosa que hago.",
-      "En estos tiempos donde la Inteligencia artificial esta comenzando a tomar mucha fuerza en todo el entorno, reflexiono sobre como las cosas hechas por los humanos deben verse justo asi, mas humanas, los humanos no somos perfectos, ¿por que mis obras deberían de serlo? si estas son una pequeña extensión de mi.",
+      "Este año comencé a explorar un poco más la naturaleza: sus formas, texturas y los patrones que forman. He prestado más atención de lo usual a percibir esas formas orgánicas e imperfectas, aplicándolas a mi obra y disfrutando un poco más del error: esos trazos imperfectos y esos errores que le dan mayor autenticidad a cada cosa que hago.",
+      "En estos tiempos, donde la inteligencia artificial está comenzando a tomar mucha fuerza en todo el entorno, reflexiono sobre cómo las cosas hechas por los humanos deben verse justo así: más humanas. Los humanos no somos perfectos, ¿por qué mis obras deberían serlo, si son una pequeña extensión de mí?",
     ],
     en: [
       "This year I started exploring nature a bit more — its shapes, textures and the patterns they form. I've been paying more attention than usual to those organic, imperfect forms, bringing them into my work and enjoying the mistakes a little more: those imperfect strokes and errors that give everything I make more authenticity.",

@@ -21,7 +21,9 @@ function textBlockHeight(piece: Piece, width: number) {
   let height = TEXT_TOP_MARGIN + DATE_LINE_HEIGHT;
   if (piece.caption) {
     const charsPerLine = Math.max(1, Math.floor(width / AVG_CHAR_WIDTH));
-    const lines = Math.max(1, Math.ceil(piece.caption.length / charsPerLine));
+    // el caption cambia con el idioma: se reserva el alto del más largo
+    const longest = Math.max(piece.caption.length, piece.captionEn?.length ?? 0);
+    const lines = Math.max(1, Math.ceil(longest / charsPerLine));
     height += CAPTION_TOP_MARGIN + lines * CAPTION_LINE_HEIGHT;
   }
   return height + BOTTOM_PADDING;
