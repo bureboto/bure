@@ -4,8 +4,8 @@ import { useEffect, useState } from "react";
 import { usePathname } from "next/navigation";
 import HeaderContent from "@/components/HeaderContent";
 
-/** Tool pages where the floating bar would cover the controls. */
-const HIDDEN_ON = ["/pulso/thumb"];
+/** Sections where the floating bar is hidden (all of Pulso: brand pages and tools). */
+const HIDDEN_UNDER = ["/pulso", "/elpulsodelasdivisas"];
 
 export default function FloatingHeader() {
   const pathname = usePathname();
@@ -18,7 +18,7 @@ export default function FloatingHeader() {
     return () => window.removeEventListener("scroll", onScroll);
   }, []);
 
-  if (HIDDEN_ON.includes(pathname)) return null;
+  if (HIDDEN_UNDER.some((p) => pathname === p || pathname.startsWith(`${p}/`))) return null;
 
   return (
     <div

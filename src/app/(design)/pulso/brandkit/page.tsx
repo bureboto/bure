@@ -678,13 +678,6 @@ export default function BrandKit() {
           </Content2>
           </section>
 
-          <section id="casos-de-uso" className="scroll-mt-[88px]">
-          <Content2 title={<Title>Casos de uso</Title>}>
-            <Content2Item first media={<div className="w-full aspect-video bg-[#e3e9ef]" />}>
-              <ItemText focus="Esta sección está en proceso. La iremos actualizando conforme tengamos casos de uso reales de la marca." />
-            </Content2Item>
-          </Content2>
-          </section>
         </div>
       </div>
     </ContentGrid>
