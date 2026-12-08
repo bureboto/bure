@@ -408,12 +408,12 @@ export default function BrandKit() {
 
       <Content2 title={<Title>Motions</Title>}>
         <Content2Item first media={<Media video={motion("Pulso_Iso_Only")} alt="Animación del isotipo de Pulso" />}>
-          <ItemText focus="El isotipo se arma como se lee una vela: primero el cuerpo, luego la mecha y al final el pulso.">
+          <ItemText focus="El isotipo nace como nace un precio en la gráfica: de una línea que se convierte en vela y empieza a latir.">
             <Body
               paragraphs={[
-                "Las animaciones parten de la misma idea del logo. La vela aparece primero, como si se trazara en una gráfica; después se le suma la mecha y, al cerrarse el círculo, las barras laterales salen como ondas: el latido que le da nombre a la marca.",
-                "Son movimientos cortos, de uno a tres segundos, con entradas rápidas y finales suaves. Queremos que se sientan ágiles, como el mercado, sin distraer del contenido.",
-                "El motion sigue las mismas reglas de color que el logo, con Magma sobre Navy como versión principal.",
+                "La animación arranca con una pequeña línea horizontal, como la marca de un precio. Esa línea se estira hacia arriba y abajo hasta formar el cuerpo de la vela, luego la cruza la mecha y, en el último momento, el círculo se abre y las barras laterales salen hacia afuera como ondas.",
+                "Al final las ondas dan un último pulso y se quedan quietas. Ese pequeño rebote es la firma de la marca: se siente vivo, como el mercado, pero termina estable, como queremos que se sienta la información de Pulso.",
+                "Todo pasa en unos tres segundos. Es lo bastante rápido para no hacer esperar a nadie y lo bastante claro para que el logo se entienda en cada paso.",
               ]}
             />
           </ItemText>
@@ -426,9 +426,9 @@ export default function BrandKit() {
               video: motion("Pulso_Iso"),
               alt: "Animación del isotipo en sus cuatro combinaciones de color",
               paragraphs: [
-                "La animación del isotipo en sus cuatro combinaciones: negro sobre blanco, Magma sobre Navy, Navy sobre Magma y blanco sobre negro.",
-                "La secuencia siempre es la misma: cuerpo de la vela, mecha, círculo y ondas. La usamos en aperturas y cierres de video, en stories y como firma al final de una pieza.",
-                "No cambiamos el orden ni la velocidad. Si el espacio es muy pequeño, es mejor usar el isotipo fijo.",
+                "Es la misma construcción de la intro, en las cuatro combinaciones de color a la vez: negro sobre blanco, Magma sobre Navy, Navy sobre Magma y blanco sobre negro.",
+                "Las cuatro se mueven sincronizadas, así que se ve que el movimiento es parte del logo y no depende del color. Línea, vela, mecha y ondas aparecen siempre en el mismo orden y con el mismo ritmo.",
+                "La usamos en aperturas y cierres de video, en stories y como firma al final de una pieza. Si el espacio es muy pequeño, es mejor usar el isotipo fijo.",
               ],
             },
             {
@@ -436,9 +436,9 @@ export default function BrandKit() {
               video: motion("Pulso_Logos"),
               alt: "Animación del logotipo de Pulso en sus cuatro combinaciones de color",
               paragraphs: [
-                "Después de que el isotipo late, el nombre “Pulso” aparece a su derecha, letra por letra, como si se escribiera en vivo.",
-                "Es la versión para presentar la marca: intros de video, pantallas de inicio y cierres donde hay espacio horizontal.",
-                "Tiene las mismas cuatro combinaciones de color y respeta el orden del logo fijo: primero el isotipo y después el nombre.",
+                "Primero se arma el isotipo y, en cuanto termina de latir, el nombre “Pulso” se desliza desde la derecha hasta quedar junto a él, como si el latido lo empujara a escena.",
+                "El nombre entra con un movimiento suave que frena poco a poco al llegar a su lugar, para que la lectura sea natural: primero el símbolo, luego la palabra.",
+                "Es la versión para presentar la marca en intros de video, pantallas de inicio y cierres donde hay espacio horizontal. Tiene las mismas cuatro combinaciones de color.",
               ],
             },
           ]}
@@ -450,8 +450,9 @@ export default function BrandKit() {
           <ItemText focus="En el podcast, Pulso se escucha. El motion le da ritmo sin quitarle protagonismo a la voz.">
             <Body
               paragraphs={[
-                "El intro abre con el isotipo girando sobre Navy. Los bloques Magma entran desde los costados y forman la misma ventana con esquinas recortadas que usamos en el resto de las piezas; dentro aparece el logo y después la promesa: “Información estratégica para tus inversiones y tesorería”.",
-                "Todos los gráficos del podcast salen de ese sistema: bloques de color, recortes laterales inspirados en el isotipo y DM Sans para los textos. Así el video se reconoce como Pulso aunque se vea sin sonido, que es como se consume la mayoría del contenido en redes.",
+                "El intro empieza igual que el logo: una línea que se vuelve vela y late. Después, un círculo Magma crece desde el centro y abre la pantalla; los bloques de color se acomodan hasta formar la ventana Navy con esquinas recortadas que usamos en el resto de las piezas, y dentro aparece el logo.",
+                "La ventana cambia de forma una vez más, se convierte en una cruz y, mientras se transforma, se escribe la promesa: “Información estratégica para tus inversiones y tesorería”. Al final el Navy llena la pantalla y da paso a la conversación.",
+                "Cada transición parte de la anterior, sin cortes, para que el intro se sienta como un solo movimiento continuo. Dura unos once segundos y se reconoce aunque se vea sin sonido, que es como se consume la mayoría del contenido en redes.",
               ]}
             />
           </ItemText>
@@ -464,8 +465,9 @@ export default function BrandKit() {
               video: motion("Pulso_Spinner"),
               alt: "Isotipo girando como indicador de carga",
               paragraphs: [
-                "El isotipo gira sobre su eje y las ondas laterales laten mientras algo carga. Lo usamos como transición entre bloques del episodio, en pantallas de espera y como indicador de carga en la web.",
-                "Dura un segundo y se repite en loop sin cansar. Funciona en las cuatro combinaciones de color.",
+                "El isotipo gira sobre su propio eje, como una moneda, y mientras da la vuelta las ondas laterales se encogen y vuelven a abrirse.",
+                "Es un movimiento corto, de un segundo, pensado para repetirse en loop sin que canse ni se note dónde empieza y dónde termina.",
+                "Lo usamos para indicar que algo está cargando, en pantallas de espera y como transición rápida entre bloques del episodio.",
               ],
             },
             {
@@ -473,8 +475,9 @@ export default function BrandKit() {
               video: motion("Pulso_Cortinilla_FechaClave"),
               alt: "Cortinilla de sección “Fechas clave”",
               paragraphs: [
-                "Separa los temas dentro de un episodio. Un círculo Navy se abre sobre el video, se convierte en la ventana con recortes sobre fondo Magma y presenta el nombre de la sección, en este caso “Fechas clave”; luego se disuelve y regresa a la conversación.",
-                "Solo cambia el texto de la sección. La forma, el color y la duración (4 segundos) se mantienen para que la audiencia identifique el cambio de tema de inmediato.",
+                "Separa los temas dentro de un episodio. Un círculo Navy se abre desde el centro del video y crece hasta cubrir la pantalla; en el camino se transforma en la ventana con recortes sobre fondo Magma y el nombre de la sección se escribe letra por letra, en este caso “Fechas clave”.",
+                "Después todo se desvanece y la conversación reaparece detrás, con el título todavía visible por un instante, para que el cambio de tema se sienta como una pausa y no como un corte.",
+                "Dura cuatro segundos. Solo cambia el texto de la sección; la forma, los colores y el ritmo se mantienen para que la audiencia lo reconozca de inmediato.",
               ],
             },
           ]}
@@ -487,8 +490,9 @@ export default function BrandKit() {
               video: motion("Timer_Preview"),
               alt: "Cuenta regresiva para transmisiones en vivo",
               paragraphs: [
-                "Cuenta regresiva para las transmisiones en vivo. Muestra cuánto falta para empezar, el tema del análisis, el invitado y la cuenta de redes, con el logo en vertical a un costado.",
-                "Los aros Navy y Magma giran detrás de la tarjeta para que la pantalla se sienta viva mientras la audiencia espera. El número es el protagonista: DM Sans ligera, en grande y en Navy sobre Magma.",
+                "Cuenta regresiva para las transmisiones en vivo. Al centro, una tarjeta Magma muestra cuánto falta para empezar, el tema del análisis, el invitado y la cuenta de redes, con el logo en vertical a un costado.",
+                "Mientras los segundos bajan, los aros Navy y Magma del fondo giran y se expanden lentamente, como ondas que salen del isotipo. Así la pantalla se siente viva durante la espera, pero sin distraer del número, que es el protagonista.",
+                "El movimiento del fondo es continuo y tranquilo a propósito: acompaña la cuenta regresiva sin generar prisa.",
               ],
             },
             {
@@ -496,8 +500,9 @@ export default function BrandKit() {
               video: motion("Pulso_Name_tag"),
               alt: "Identificador con nombre y cargo del especialista",
               paragraphs: [
-                "Identifica a quien habla. El nombre aparece junto a un corchete Magma, tomado de las barras del isotipo, y debajo, en menor tamaño, su cargo o especialidad.",
-                "Va en la esquina inferior izquierda, sobre la imagen de cámara, con el isotipo en blanco en la esquina superior derecha como marca de agua. Entra al inicio de cada intervención y sale a los pocos segundos.",
+                "Identifica a quien habla. Primero aparece un corchete Magma, tomado de las barras del isotipo, y desde ahí se desliza el nombre, seguido un instante después por su cargo o especialidad.",
+                "La entrada escalonada (corchete, nombre y cargo) guía la lectura en orden y se siente ligera sobre la imagen de cámara. Al salir hace el mismo movimiento en reversa.",
+                "Va en la esquina inferior izquierda, con el isotipo en blanco en la esquina superior derecha como marca de agua, y se muestra al inicio de cada intervención durante unos segundos.",
               ],
             },
           ]}
