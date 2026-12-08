@@ -1,6 +1,7 @@
 import { Fragment, type ReactNode } from "react";
 import ContentGrid from "@/components/ContentGrid";
 import LateralMenu, { type MenuSection } from "./LateralMenu";
+import DownloadBrandKit from "./DownloadBrandKit";
 import BrandTabs from "@/components/BrandTabs";
 import Content2, { Content2Item } from "@/components/caseStudy/Content2";
 import { HeroIntro, HeroLead } from "@/components/caseStudy/Hero";
@@ -187,14 +188,7 @@ export default function BrandKit() {
               paragraphs={[
                 "Todo lo que diseñemos de aquí en adelante parte de este documento.",
                 "Encontrarás el logo, los colores, la tipografía, los iconos, los layouts y ejemplos de cómo usarlos.",
-                <a
-                  key="dl"
-                  href="/design/elpulsodelasdivisas/Pulso_BrandKit.zip"
-                  download
-                  className="underline underline-offset-2 hover:text-[#1d1d1d] transition-colors"
-                >
-                  Descarga Brand kit
-                </a>,
+                <DownloadBrandKit key="dl" />,
               ]}
             />
           </HeroIntro>
