@@ -74,6 +74,47 @@ function RuleGroup({ heading, rules }: { heading: string; rules: { title: string
   );
 }
 
+/** Motion videos and social-media composites for the Motions / Podcast / Social media blocks. */
+const motion = (name: string) => `/design/elpulsodelasdivisas/Pulso_Motions/${name}.mp4`;
+const social = (name: string) => `/design/elpulsodelasdivisas/Images_BrandKit/${name}.jpg`;
+
+/** 16:9 media slot (Figma: 580 × 326.25): looping muted video or image. */
+function Media({ video, image, alt }: { video?: string; image?: string; alt: string }) {
+  return video ? (
+    <video
+      src={video}
+      aria-label={alt}
+      className="aspect-video w-full object-cover"
+      autoPlay
+      loop
+      muted
+      playsInline
+    />
+  ) : (
+    // eslint-disable-next-line @next/next/no-img-element
+    <img src={image} alt={alt} className="aspect-video w-full object-cover" />
+  );
+}
+
+type PairItem = { title: string; video?: string; image?: string; alt: string; paragraphs: ReactNode[] };
+
+/** "Items" row of the newer blocks: two items side by side, each media over H/3 title + Body/sm. */
+function PairRow({ items }: { items: [PairItem, PairItem] }) {
+  return (
+    <div className="grid grid-cols-1 gap-10 border-t border-[#909096] pt-10 md:grid-cols-2">
+      {items.map((item) => (
+        <div key={item.title} className="flex flex-col gap-10">
+          <Media video={item.video} image={item.image} alt={item.alt} />
+          <div className="flex flex-col gap-4">
+            <Subtitle24>{item.title}</Subtitle24>
+            <Body paragraphs={item.paragraphs} />
+          </div>
+        </div>
+      ))}
+    </div>
+  );
+}
+
 type ColorSpec = { name: string; hex: string; rgb: string; cmyk: string };
 
 /** One color in the Colores grid: bold name over hex / RGB / CMYK. */
@@ -363,6 +404,233 @@ export default function BrandKit() {
             />
           </ItemText>
         </Content2Item>
+      </Content2>
+
+      <Content2 title={<Title>Motions</Title>}>
+        <Content2Item first media={<Media video={motion("Pulso_Iso_Only")} alt="Animación del isotipo de Pulso" />}>
+          <ItemText focus="El isotipo se arma como se lee una vela: primero el cuerpo, luego la mecha y al final el pulso.">
+            <Body
+              paragraphs={[
+                "Las animaciones parten de la misma idea del logo. La vela aparece primero, como si se trazara en una gráfica; después se le suma la mecha y, al cerrarse el círculo, las barras laterales salen como ondas: el latido que le da nombre a la marca.",
+                "Son movimientos cortos, de uno a tres segundos, con entradas rápidas y finales suaves. Queremos que se sientan ágiles, como el mercado, sin distraer del contenido.",
+                "El motion sigue las mismas reglas de color que el logo, con Magma sobre Navy como versión principal.",
+              ]}
+            />
+          </ItemText>
+        </Content2Item>
+
+        <PairRow
+          items={[
+            {
+              title: "Iso",
+              video: motion("Pulso_Iso"),
+              alt: "Animación del isotipo en sus cuatro combinaciones de color",
+              paragraphs: [
+                "La animación del isotipo en sus cuatro combinaciones: negro sobre blanco, Magma sobre Navy, Navy sobre Magma y blanco sobre negro.",
+                "La secuencia siempre es la misma: cuerpo de la vela, mecha, círculo y ondas. La usamos en aperturas y cierres de video, en stories y como firma al final de una pieza.",
+                "No cambiamos el orden ni la velocidad. Si el espacio es muy pequeño, es mejor usar el isotipo fijo.",
+              ],
+            },
+            {
+              title: "Logotipo",
+              video: motion("Pulso_Logos"),
+              alt: "Animación del logotipo de Pulso en sus cuatro combinaciones de color",
+              paragraphs: [
+                "Después de que el isotipo late, el nombre “Pulso” aparece a su derecha, letra por letra, como si se escribiera en vivo.",
+                "Es la versión para presentar la marca: intros de video, pantallas de inicio y cierres donde hay espacio horizontal.",
+                "Tiene las mismas cuatro combinaciones de color y respeta el orden del logo fijo: primero el isotipo y después el nombre.",
+              ],
+            },
+          ]}
+        />
+      </Content2>
+
+      <Content2 title={<Title>Podcast</Title>}>
+        <Content2Item first media={<Media video={motion("Pulso_Preview_Intro")} alt="Intro del podcast de Pulso" />}>
+          <ItemText focus="En el podcast, Pulso se escucha. El motion le da ritmo sin quitarle protagonismo a la voz.">
+            <Body
+              paragraphs={[
+                "El intro abre con el isotipo girando sobre Navy. Los bloques Magma entran desde los costados y forman la misma ventana con esquinas recortadas que usamos en el resto de las piezas; dentro aparece el logo y después la promesa: “Información estratégica para tus inversiones y tesorería”.",
+                "Todos los gráficos del podcast salen de ese sistema: bloques de color, recortes laterales inspirados en el isotipo y DM Sans para los textos. Así el video se reconoce como Pulso aunque se vea sin sonido, que es como se consume la mayoría del contenido en redes.",
+              ]}
+            />
+          </ItemText>
+        </Content2Item>
+
+        <PairRow
+          items={[
+            {
+              title: "Spinner",
+              video: motion("Pulso_Spinner"),
+              alt: "Isotipo girando como indicador de carga",
+              paragraphs: [
+                "El isotipo gira sobre su eje y las ondas laterales laten mientras algo carga. Lo usamos como transición entre bloques del episodio, en pantallas de espera y como indicador de carga en la web.",
+                "Dura un segundo y se repite en loop sin cansar. Funciona en las cuatro combinaciones de color.",
+              ],
+            },
+            {
+              title: "Cortinilla",
+              video: motion("Pulso_Cortinilla_FechaClave"),
+              alt: "Cortinilla de sección “Fechas clave”",
+              paragraphs: [
+                "Separa los temas dentro de un episodio. Un círculo Navy se abre sobre el video, se convierte en la ventana con recortes sobre fondo Magma y presenta el nombre de la sección, en este caso “Fechas clave”; luego se disuelve y regresa a la conversación.",
+                "Solo cambia el texto de la sección. La forma, el color y la duración (4 segundos) se mantienen para que la audiencia identifique el cambio de tema de inmediato.",
+              ],
+            },
+          ]}
+        />
+
+        <PairRow
+          items={[
+            {
+              title: "Timer",
+              video: motion("Timer_Preview"),
+              alt: "Cuenta regresiva para transmisiones en vivo",
+              paragraphs: [
+                "Cuenta regresiva para las transmisiones en vivo. Muestra cuánto falta para empezar, el tema del análisis, el invitado y la cuenta de redes, con el logo en vertical a un costado.",
+                "Los aros Navy y Magma giran detrás de la tarjeta para que la pantalla se sienta viva mientras la audiencia espera. El número es el protagonista: DM Sans ligera, en grande y en Navy sobre Magma.",
+              ],
+            },
+            {
+              title: "Naming",
+              video: motion("Pulso_Name_tag"),
+              alt: "Identificador con nombre y cargo del especialista",
+              paragraphs: [
+                "Identifica a quien habla. El nombre aparece junto a un corchete Magma, tomado de las barras del isotipo, y debajo, en menor tamaño, su cargo o especialidad.",
+                "Va en la esquina inferior izquierda, sobre la imagen de cámara, con el isotipo en blanco en la esquina superior derecha como marca de agua. Entra al inicio de cada intervención y sale a los pocos segundos.",
+              ],
+            },
+          ]}
+        />
+      </Content2>
+
+      <Content2 title={<Title>Social media</Title>}>
+        <Content2Item first media={<Media image={social("SocialMedia_Intro")} alt="Perfil de Instagram de El Pulso de las Divisas" />}>
+          <ItemText focus="Cada formato tiene una función clara: dar el dato, explicarlo o tomar postura.">
+            <Body
+              paragraphs={[
+                "En redes es donde más nos ven, y casi siempre desde el celular. Por eso todas las piezas comparten la misma base: logo visible, DM Sans, Navy y Magma, y la cifra o el titular como protagonista.",
+                "El perfil resume la propuesta en tres líneas: análisis diario del USD/MXN, mercados y manejo de riesgo cambiario, y pagos transfronterizos. El isotipo en Magma funciona como foto de perfil porque se reconoce incluso en tamaño mínimo.",
+                "Estos son los formatos que usamos hoy y para qué sirve cada uno.",
+              ]}
+            />
+          </ItemText>
+        </Content2Item>
+
+        <PairRow
+          items={[
+            {
+              title: "Thumbnails",
+              image: social("SocialMedia_Thumb"),
+              alt: "Miniaturas de video en Navy y Magma",
+              paragraphs: [
+                "Miniaturas para YouTube y Spotify. El titular va a la izquierda, la fotografía a la derecha y el recorte lateral del isotipo une ambas partes.",
+                "La parte clave del titular va en Magma, o en bold en la versión Magma, para que se lea primero incluso en pantalla pequeña. Hay tres fondos: Navy, blanco y Magma; alternarlos evita que el feed se vea repetido.",
+              ],
+            },
+            {
+              title: "Panorama general",
+              image: social("SocialMedia_Panorama"),
+              alt: "Resumen diario de mercados para WhatsApp",
+              paragraphs: [
+                "El resumen del día en una sola imagen para WhatsApp y stories: tipo de cambio con su variación y tendencia, rango overnight, soportes, pivote, resistencias, divisas, bolsas, commodities, criptomonedas y fechas clave.",
+                "Es la pieza más densa, así que el orden es fijo y la jerarquía hace el trabajo: el USD/MXN en grande, los encabezados en Magma y los datos en Navy. Al final va el link al análisis completo.",
+              ],
+            },
+          ]}
+        />
+
+        <PairRow
+          items={[
+            {
+              title: "Minutas",
+              image: social("SocialMedia_Minutas"),
+              alt: "Lectura de la minuta de Banxico en una página",
+              paragraphs: [
+                "Lectura de las minutas de Banxico y la Fed en una sola página. Arriba van el titular y el tono de la minuta en una escala de recortes a alzas; después, la votación, la tasa objetivo y cómo se movió el USD/MXN con la publicación.",
+                "Cierra con lo que cambió respecto a la reunión anterior y con las zonas de reacción. Las etiquetas de color marcan si el mensaje es más restrictivo o más flexible, para entender la postura sin leerlo todo.",
+              ],
+            },
+            {
+              title: "Carruseles",
+              image: social("SocialMedia_Carouseles"),
+              alt: "Portada, lámina interior y cierre de un carrusel",
+              paragraphs: [
+                "Para explicar un tema en varios pasos. La portada plantea la pregunta en Navy con la palabra clave en Magma; las láminas interiores desarrollan el análisis con datos, como las zonas de reacción del USD/MXN, y la última invita a la acción, por ejemplo a comentar una palabra para recibir el paper completo.",
+                "Los puntos de paginación y el recorte lateral conectan cada lámina con la siguiente.",
+              ],
+            },
+          ]}
+        />
+
+        <PairRow
+          items={[
+            {
+              title: "Covers de opinión",
+              image: social("SocialMedia_CoversOpinion"),
+              alt: "Portadas de opinión con fotografía en duotono",
+              paragraphs: [
+                "Portadas para videos y piezas de opinión de los especialistas. La fotografía va en duotono (Navy, gris o Magma) y sobre ella el titular, casi siempre en forma de pregunta.",
+                "El duotono unifica fotos de distinta calidad y origen, y deja claro que es la voz de Pulso tomando postura. Abajo va la firma: “No sigas el mercado, anticípalo”.",
+              ],
+            },
+            {
+              title: "Tipo de cambio al día",
+              image: social("SocialMedia_TipoCambio"),
+              alt: "Pieza con el tipo de cambio FIX del día",
+              paragraphs: [
+                "Un solo dato, sin ruido: el tipo de cambio FIX del día en grande, en Magma sobre Navy, y abajo un dato de contexto, como la depreciación acumulada del año.",
+                "Siempre lleva fecha y fuente. Es la pieza más rápida de producir y de las que más se comparten, por eso su estructura no cambia.",
+              ],
+            },
+          ]}
+        />
+
+        <PairRow
+          items={[
+            {
+              title: "Substack",
+              image: social("SocialMedia_Substack"),
+              alt: "Cita destacada de un artículo de Substack",
+              paragraphs: [
+                "Cita destacada de los artículos de Substack. El titular combina Magma para el dato y Navy para el contexto, seguido de un extracto breve y la firma del autor.",
+                "La ventana blanca con recortes sobre fondo Magma retoma la forma del isotipo y distingue la cita de las piezas de datos.",
+              ],
+            },
+            {
+              title: "Precio diario",
+              image: social("SocialMedia_PrecioDiario"),
+              alt: "Precio del USD/MXN con invitación a escuchar el episodio",
+              paragraphs: [
+                "El precio del USD/MXN con su variación y zonas de reacción, acompañado del tema del día y una invitación a escuchar el episodio en Spotify y Apple Podcasts.",
+                "Une el dato con el contenido: quien llega por el precio se queda con el análisis. El botón Magma es el único llamado a la acción de la pieza.",
+              ],
+            },
+          ]}
+        />
+
+        <PairRow
+          items={[
+            {
+              title: "Menciones a personas",
+              image: social("SocialMedia_MencionesPersonas"),
+              alt: "Pieza en memoria de una figura del mundo financiero",
+              paragraphs: [
+                "Para reconocer a figuras relevantes del mundo financiero, como homenajes o aniversarios. Fotografía en escala de grises, nombre en Magma, fechas y una cita representativa con su fuente.",
+                "Es un formato sobrio a propósito: el gris y el espacio en blanco le dan el tono respetuoso que pide el tema. Siempre damos crédito a la fotografía.",
+              ],
+            },
+            {
+              title: "Portadas",
+              image: social("SocialMedia_Portadas"),
+              alt: "Portadas de carrusel para temas especiales",
+              paragraphs: [
+                "Portadas de carrusel para temas especiales fuera del tipo de cambio, como una salida a bolsa. La fotografía ocupa toda la altura dentro de la ventana con recortes, con el isotipo arriba y la pregunta al centro.",
+                "Elegimos la versión clara o la oscura según la foto, para mantener el contraste del texto. Los puntos de paginación indican que hay más láminas.",
+              ],
+            },
+          ]}
+        />
       </Content2>
 
       <Content2 title={<Title>Casos de uso</Title>}>
