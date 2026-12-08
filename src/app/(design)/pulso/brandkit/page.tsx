@@ -443,11 +443,11 @@ export default function BrandKit() {
           <section id="motions" className="scroll-mt-[88px]">
           <Content2 title={<Title>Motions</Title>}>
             <Content2Item first media={<Media video={motion("Pulso_Iso_Only")} alt="Animación del isotipo de Pulso" />}>
-              <ItemText focus="El isotipo nace como nace un precio en la gráfica: de una línea que se convierte en vela y empieza a latir.">
+              <ItemText focus="El isotipo nace de una vela japonesa de la que sale el pulso: la información viene directo del mercado.">
                 <Body
                   paragraphs={[
-                    "La animación arranca con una pequeña línea horizontal, como la marca de un precio. Esa línea se estira hacia arriba y abajo hasta formar el cuerpo de la vela, luego la cruza la mecha y, en el último momento, el círculo se abre y las barras laterales salen hacia afuera como ondas.",
-                    "Al final las ondas dan un último pulso y se quedan quietas. Ese pequeño rebote es la firma de la marca: se siente vivo, como el mercado, pero termina estable, como queremos que se sienta la información de Pulso.",
+                    "La animación arranca con una pequeña línea que se estira hasta formar el cuerpo de la vela japonesa. Luego la cruza la mecha y, al final, de la vela sale el pulso: el círculo se abre y las barras laterales se expanden como ondas.",
+                    "Ese pulso es la idea central de la marca: la información nace del mercado y Pulso es el medio que la transmite. El último rebote se siente vivo, como el mercado, pero termina estable, como queremos que se sienta nuestra información.",
                     "Todo pasa en unos tres segundos. Es lo bastante rápido para no hacer esperar a nadie y lo bastante claro para que el logo se entienda en cada paso.",
                   ]}
                 />
@@ -461,9 +461,9 @@ export default function BrandKit() {
                   video: motion("Pulso_Iso"),
                   alt: "Animación del isotipo en sus cuatro combinaciones de color",
                   paragraphs: [
-                    "Es la misma construcción de la intro, en las cuatro combinaciones de color a la vez: negro sobre blanco, Magma sobre Navy, Navy sobre Magma y blanco sobre negro.",
-                    "Las cuatro se mueven sincronizadas, así que se ve que el movimiento es parte del logo y no depende del color. Línea, vela, mecha y ondas aparecen siempre en el mismo orden y con el mismo ritmo.",
-                    "La usamos en aperturas y cierres de video, en stories y como firma al final de una pieza. Si el espacio es muy pequeño, es mejor usar el isotipo fijo.",
+                    "Es la misma construcción de la intro en las cuatro combinaciones de color: negro sobre blanco, Magma sobre Navy, Navy sobre Magma y blanco sobre negro.",
+                    "Las mostramos juntas como guía: cada una está lista para usarse según lo pida la pieza o el fondo. La regla es cuidar siempre el buen contraste, para que la marca tenga una presencia sólida sin importar el soporte donde comuniquemos.",
+                    "El movimiento es el mismo en todas: vela, mecha y pulso aparecen siempre en el mismo orden y con el mismo ritmo. La usamos en aperturas y cierres de video, en stories y como firma al final de una pieza; si el espacio es muy pequeño, es mejor usar el isotipo fijo.",
                   ],
                 },
                 {
@@ -484,12 +484,12 @@ export default function BrandKit() {
           <section id="podcast" className="scroll-mt-[88px]">
           <Content2 title={<Title>Podcast</Title>}>
             <Content2Item first media={<Media video={motion("Pulso_Preview_Intro")} alt="Intro del podcast de Pulso" />}>
-              <ItemText focus="En el podcast, Pulso se escucha. El motion le da ritmo sin quitarle protagonismo a la voz.">
+              <ItemText focus="Hoy el podcast es audio. Estas piezas dejan bases sólidas para dar el salto a contenido multimedia, ya sea en monólogo o con invitados.">
                 <Body
                   paragraphs={[
-                    "El intro empieza igual que el logo: una línea que se vuelve vela y late. Después, un círculo Magma crece desde el centro y abre la pantalla; los bloques de color se acomodan hasta formar la ventana Navy con esquinas recortadas que usamos en el resto de las piezas, y dentro aparece el logo.",
-                    "La ventana cambia de forma una vez más, se convierte en una cruz y, mientras se transforma, se escribe la promesa: “Información estratégica para tus inversiones y tesorería”. Al final el Navy llena la pantalla y da paso a la conversación.",
-                    "Cada transición parte de la anterior, sin cortes, para que el intro se sienta como un solo movimiento continuo. Dura unos once segundos y se reconoce aunque se vea sin sonido, que es como se consume la mayoría del contenido en redes.",
+                    "El intro empieza igual que el logo: una línea que se vuelve vela y late. Después, un círculo Magma crece desde el centro y abre la pantalla; los bloques de color se acomodan hasta formar el cuerpo de una vela japonesa en Navy, la misma que usamos en el resto de las piezas, y dentro aparece el logo.",
+                    "La vela cambia de forma una vez más, se convierte en una cruz y, mientras se transforma, se escribe la promesa: “Información estratégica para tus inversiones y tesorería”. Al final el Navy llena la pantalla y da paso al contenido.",
+                    "Cada transición parte de la anterior, sin cortes, para que el intro se sienta como un solo movimiento continuo de unos once segundos.",
                   ]}
                 />
               </ItemText>
@@ -500,11 +500,11 @@ export default function BrandKit() {
                 {
                   title: "Spinner",
                   video: motion("Pulso_Spinner"),
-                  alt: "Isotipo girando como indicador de carga",
+                  alt: "Isotipo pulsando en loop",
                   paragraphs: [
-                    "El isotipo gira sobre su propio eje, como una moneda, y mientras da la vuelta las ondas laterales se encogen y vuelven a abrirse.",
+                    "El isotipo late: el pulso sale de la vela japonesa, se abre y vuelve a ella una y otra vez. Simboliza cómo la información emana directo del mercado, y nosotros somos el medio que la transmite.",
                     "Es un movimiento corto, de un segundo, pensado para repetirse en loop sin que canse ni se note dónde empieza y dónde termina.",
-                    "Lo usamos para indicar que algo está cargando, en pantallas de espera y como transición rápida entre bloques del episodio.",
+                    "Como el isotipo está “emanando información”, el loop sirve para dar la sensación de transmisión en vivo, y también como spinner de carga en nuestro sitio web.",
                   ],
                 },
                 {
@@ -512,7 +512,7 @@ export default function BrandKit() {
                   video: motion("Pulso_Cortinilla_FechaClave"),
                   alt: "Cortinilla de sección “Fechas clave”",
                   paragraphs: [
-                    "Separa los temas dentro de un episodio. Un círculo Navy se abre desde el centro del video y crece hasta cubrir la pantalla; en el camino se transforma en la ventana con recortes sobre fondo Magma y el nombre de la sección se escribe letra por letra, en este caso “Fechas clave”.",
+                    "Separa los temas dentro de un episodio. Un círculo Navy se abre desde el centro del video y crece hasta cubrir la pantalla; en el camino se transforma en la vela japonesa sobre fondo Magma y el nombre de la sección se escribe letra por letra, en este caso “Fechas clave”.",
                     "Después todo se desvanece y la conversación reaparece detrás, con el título todavía visible por un instante, para que el cambio de tema se sienta como una pausa y no como un corte.",
                     "Dura cuatro segundos. Solo cambia el texto de la sección; la forma, los colores y el ritmo se mantienen para que la audiencia lo reconozca de inmediato.",
                   ],
@@ -525,11 +525,11 @@ export default function BrandKit() {
                 {
                   title: "Timer",
                   video: motion("Timer_Preview"),
-                  alt: "Cuenta regresiva para transmisiones en vivo",
+                  alt: "Cuenta regresiva para iniciar contenido",
                   paragraphs: [
-                    "Cuenta regresiva para las transmisiones en vivo. Al centro, una tarjeta Magma muestra cuánto falta para empezar, el tema del análisis, el invitado y la cuenta de redes, con el logo en vertical a un costado.",
-                    "Mientras los segundos bajan, los aros Navy y Magma del fondo giran y se expanden lentamente, como ondas que salen del isotipo. Así la pantalla se siente viva durante la espera, pero sin distraer del número, que es el protagonista.",
-                    "El movimiento del fondo es continuo y tranquilo a propósito: acompaña la cuenta regresiva sin generar prisa.",
+                    "Cuenta regresiva para el inicio del contenido. El arte es un zoom al isotipo: al centro está el cuerpo de la vela japonesa y, dentro, cuánto falta para empezar, el tema del análisis, el invitado y la cuenta de redes, con el logo en vertical a un costado.",
+                    "Que el texto viva dentro de la vela tiene intención: es como si estuviéramos por entrar en ella para ver la información del mercado.",
+                    "Mientras los segundos bajan, el isotipo pulsa en el fondo, como lo hace siempre la marca. El movimiento es continuo y tranquilo: acompaña la espera sin distraer del número.",
                   ],
                 },
                 {
@@ -537,8 +537,8 @@ export default function BrandKit() {
                   video: motion("Pulso_Name_tag"),
                   alt: "Identificador con nombre y cargo del especialista",
                   paragraphs: [
-                    "Identifica a quien habla. Primero aparece un corchete Magma, tomado de las barras del isotipo, y desde ahí se desliza el nombre, seguido un instante después por su cargo o especialidad.",
-                    "La entrada escalonada (corchete, nombre y cargo) guía la lectura en orden y se siente ligera sobre la imagen de cámara. Al salir hace el mismo movimiento en reversa.",
+                    "Identifica a quien habla. Primero aparece la silueta de una vela japonesa en Magma, tomada del isotipo de la marca, y desde ahí se desliza el nombre, seguido un instante después por su cargo o especialidad.",
+                    "La entrada escalonada (vela, nombre y cargo) guía la lectura en orden y se siente ligera sobre la imagen de cámara. Al salir hace el mismo movimiento en reversa.",
                     "Va en la esquina inferior izquierda, con el isotipo en blanco en la esquina superior derecha como marca de agua, y se muestra al inicio de cada intervención durante unos segundos.",
                   ],
                 },
@@ -554,7 +554,7 @@ export default function BrandKit() {
                 <Body
                   paragraphs={[
                     "En redes es donde más nos ven, y casi siempre desde el celular. Por eso todas las piezas comparten la misma base: logo visible, DM Sans, Navy y Magma, y la cifra o el titular como protagonista.",
-                    "El perfil resume la propuesta en tres líneas: análisis diario del USD/MXN, mercados y manejo de riesgo cambiario, y pagos transfronterizos. El isotipo en Magma funciona como foto de perfil porque se reconoce incluso en tamaño mínimo.",
+                    "Nuestra foto de perfil es el isotipo: buscamos posicionar la marca tanto con quienes ya nos siguen como con quienes apenas nos conocerán, y se reconoce incluso en tamaño mínimo.",
                     "Estos son los formatos que usamos hoy y para qué sirve cada uno.",
                   ]}
                 />
@@ -579,6 +579,7 @@ export default function BrandKit() {
                   paragraphs: [
                     "El resumen del día en una sola imagen para WhatsApp y stories: tipo de cambio con su variación y tendencia, rango overnight, soportes, pivote, resistencias, divisas, bolsas, commodities, criptomonedas y fechas clave.",
                     "Es la pieza más densa, así que el orden es fijo y la jerarquía hace el trabajo: el USD/MXN en grande, los encabezados en Magma y los datos en Navy. Al final va el link al análisis completo.",
+                    "Para producirla ya tenemos una herramienta: basta con pegar el texto que se manda a los usuarios y la imagen se genera sola, sin esfuerzos extra.",
                   ],
                 },
               ]}
@@ -593,15 +594,16 @@ export default function BrandKit() {
                   paragraphs: [
                     "Lectura de las minutas de Banxico y la Fed en una sola página. Arriba van el titular y el tono de la minuta en una escala de recortes a alzas; después, la votación, la tasa objetivo y cómo se movió el USD/MXN con la publicación.",
                     "Cierra con lo que cambió respecto a la reunión anterior y con las zonas de reacción. Las etiquetas de color marcan si el mensaje es más restrictivo o más flexible, para entender la postura sin leerlo todo.",
+                    "La idea es que sea simple de llenar: pegar el archivo de la minuta y generar la imagen automáticamente. Como concentra mucha información, puede evolucionar a un carrusel para redes.",
                   ],
                 },
                 {
                   title: "Carruseles",
                   image: social("SocialMedia_Carouseles"),
-                  alt: "Portada, lámina interior y cierre de un carrusel",
+                  alt: "Templates de carrusel: portada, interior y cierre",
                   paragraphs: [
-                    "Para explicar un tema en varios pasos. La portada plantea la pregunta en Navy con la palabra clave en Magma; las láminas interiores desarrollan el análisis con datos, como las zonas de reacción del USD/MXN, y la última invita a la acción, por ejemplo a comentar una palabra para recibir el paper completo.",
-                    "Los puntos de paginación y el recorte lateral conectan cada lámina con la siguiente.",
+                    "Templates para redes que explican un tema en varios pasos. La portada lleva el título, con la palabra clave en Magma; los interiores tienen espacio para descripción, datos, detalles y gráficas; y el cierre, para un llamado a la acción.",
+                    "Las pantallas de ejemplo son layouts, no contenido fijo: la estructura se mantiene y el contenido cambia en cada publicación. Los puntos de paginación y el recorte lateral conectan cada pantalla con la siguiente.",
                   ],
                 },
               ]}
@@ -624,7 +626,7 @@ export default function BrandKit() {
                   alt: "Pieza con el tipo de cambio FIX del día",
                   paragraphs: [
                     "Un solo dato, sin ruido: el tipo de cambio FIX del día en grande, en Magma sobre Navy, y abajo un dato de contexto, como la depreciación acumulada del año.",
-                    "Siempre lleva fecha y fuente. Es la pieza más rápida de producir y de las que más se comparten, por eso su estructura no cambia.",
+                    "Siempre lleva fecha y fuente. Es un abstract que nos funciona muy bien para redes: al no tener tanto detalle se lee al instante, y sirve como llamado a la acción para que los usuarios busquen más información con nosotros.",
                   ],
                 },
               ]}
@@ -638,7 +640,7 @@ export default function BrandKit() {
                   alt: "Cita destacada de un artículo de Substack",
                   paragraphs: [
                     "Cita destacada de los artículos de Substack. El titular combina Magma para el dato y Navy para el contexto, seguido de un extracto breve y la firma del autor.",
-                    "La ventana blanca con recortes sobre fondo Magma retoma la forma del isotipo y distingue la cita de las piezas de datos.",
+                    "El contenido va dentro de una vela japonesa blanca sobre fondo Magma. No es solo una forma: toda la información viene del mercado y hacer el pulso es dar información de ese mercado; por eso la vela es la referencia que se repite en todo el branding.",
                   ],
                 },
                 {
@@ -646,8 +648,8 @@ export default function BrandKit() {
                   image: social("SocialMedia_PrecioDiario"),
                   alt: "Precio del USD/MXN con invitación a escuchar el episodio",
                   paragraphs: [
-                    "El precio del USD/MXN con su variación y zonas de reacción, acompañado del tema del día y una invitación a escuchar el episodio en Spotify y Apple Podcasts.",
-                    "Une el dato con el contenido: quien llega por el precio se queda con el análisis. El botón Magma es el único llamado a la acción de la pieza.",
+                    "Se publica todos los días para dar a conocer el USD/MXN. El layout pone el precio como protagonista, con su variación al lado, y debajo un bloque fijo para los niveles de referencia y el tema del día.",
+                    "Cierra con un solo botón Magma que lleva al episodio. Al repetir la misma estructura a diario, la audiencia sabe dónde buscar el dato, y quien llega por el precio se queda con el análisis.",
                   ],
                 },
               ]}
@@ -669,8 +671,8 @@ export default function BrandKit() {
                   image: social("SocialMedia_Portadas"),
                   alt: "Portadas de carrusel para temas especiales",
                   paragraphs: [
-                    "Portadas de carrusel para temas especiales fuera del tipo de cambio, como una salida a bolsa. La fotografía ocupa toda la altura dentro de la ventana con recortes, con el isotipo arriba y la pregunta al centro.",
-                    "Elegimos la versión clara o la oscura según la foto, para mantener el contraste del texto. Los puntos de paginación indican que hay más láminas.",
+                    "Portadas de carrusel para temas especiales fuera del tipo de cambio, como una salida a bolsa. La fotografía ocupa toda la altura dentro de la vela japonesa, porque estamos mandando el pulso del mercado, con el isotipo arriba y la pregunta al centro.",
+                    "Elegimos la versión clara o la oscura según la foto, para mantener el contraste del texto. Los puntos de paginación indican que hay más pantallas.",
                   ],
                 },
               ]}
