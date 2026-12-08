@@ -225,7 +225,7 @@ export default function BrandKit() {
             <Content2Item image={{ src: img("Logo_2"), alt: "Versiones del logo en Magma y Navy" }}>
               <ItemText
                 title="Contrastes"
-                focus="Magma para llamar la atención, Navy para dar confianza, juntos dan equilibrio y proyectan frescura y dinamismo sin perder la seriedad del contenido."
+                focus="Magma para llamar la atención, Navy para dar confianza; juntos dan equilibrio y proyectan frescura y dinamismo sin perder la seriedad del contenido."
               >
                 <Body
                   paragraphs={[
@@ -239,7 +239,7 @@ export default function BrandKit() {
                     <>
                       En cada combinación hay tres versiones:
                       <br />
-                      el isotipo, el logo y el logo con el slogan “El Pulso de las divisas”.
+                      el isotipo, el logo y el logo con el slogan “El Pulso de las Divisas”.
                     </>,
                   ]}
                 />
@@ -310,7 +310,7 @@ export default function BrandKit() {
               <ItemText title="Tamaños mínimos" focus="Si el logo no se lee, no sirve.">
                 <Body
                   paragraphs={[
-                    "Debajo de cierto tamaño, los detalles del isotipo se pierden y el texto deja de leerse con claridad, sobre todo en el celular, que es donde más nos consumen.",
+                    "Por debajo de cierto tamaño, los detalles del isotipo se pierden y el texto deja de leerse con claridad, sobre todo en el celular, que es donde más nos consumen.",
                     "Respetar el tamaño mínimo asegura que la marca se reconozca igual en una portada de podcast que en la foto de perfil de WhatsApp.",
                     "Tamaño mínimo: isotipo 16 px · logotipo 20 px · texto 20 px.",
                   ]}
@@ -378,7 +378,7 @@ export default function BrandKit() {
               <ItemText focus="DM Sans: limpia, fácil de leer y con números claros.">
                 <Body
                   paragraphs={[
-                    "Es una sans serif que se ve bien en pantalla, en impreso y en la mayoría de los dispositivos, cumple a la perfección que todo se lea a la primera.",
+                    "Es una sans serif que se ve bien en pantalla, en impreso y en la mayoría de los dispositivos, y cumple a la perfección con que todo se lea a la primera.",
                     "Sus cifras son claras, así que un tipo de cambio, un porcentaje o una fecha se entienden de un vistazo, algo esencial para una marca que habla de datos todos los días.",
                     "Usamos pesos ligeros y regulares para las cifras grandes y los titulares, y el bold para resaltar lo importante dentro de un texto.",
                     "Dejamos fuera las serif tipo periódico: no queremos parecer un noticiero.",
