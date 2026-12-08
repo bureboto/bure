@@ -4,7 +4,7 @@ import LateralMenu, { type MenuSection } from "./LateralMenu";
 import BrandTabs from "@/components/BrandTabs";
 import Content2, { Content2Item } from "@/components/caseStudy/Content2";
 import { HeroIntro, HeroLead } from "@/components/caseStudy/Hero";
-import { Subtitle24, FocusText, BodyText } from "@/components/caseStudy/Typography";
+import { Subtitle24, FocusText, BodyText, SectionDivider } from "@/components/caseStudy/Typography";
 
 /** Image files are named after the Figma frame they fill (Logo_1 → Logo_1.jpg, etc.). */
 const img = (name: string) => `/design/elpulsodelasdivisas/Images/${name}.jpg`;
@@ -202,12 +202,18 @@ export default function BrandKit() {
         <div className="hidden flex-1 md:block" />
       </div>
 
-      {/* Lateral menu (desktop only) beside the sections */}
+      {/* Lateral menu (desktop only) beside the sections. On desktop a single
+          full-bleed divider sits above the menu + content row; the sections'
+          own dividers span only the content column, so they never cross the
+          menu or overflow the viewport. Mobile is unchanged. */}
+      <div className="hidden lg:block">
+        <SectionDivider />
+      </div>
       <div className="flex items-start">
-        <aside className="hidden w-[144px] shrink-0 self-stretch lg:block">
+        <aside className="hidden w-[144px] shrink-0 self-stretch pt-20 lg:block">
           <LateralMenu sections={MENU} />
         </aside>
-        <div className="flex min-w-0 flex-1 flex-col">
+        <div className="flex min-w-0 flex-1 flex-col lg:[&_hr]:ml-0 lg:[&_hr]:w-full lg:[&>section:first-child>hr]:hidden">
           <section id="logos" className="scroll-mt-[88px]">
           <Content2 title={<Title>Logo</Title>}>
             <Content2Item first image={{ src: img("Logo_1"), alt: "Logo de Pulso" }}>
