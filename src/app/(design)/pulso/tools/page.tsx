@@ -1,19 +1,31 @@
 import type { Metadata } from "next";
+import ContentGrid from "@/components/ContentGrid";
+import BrandTabs from "@/components/BrandTabs";
 import ThumbGenerator from "./ThumbGenerator";
 import DailyGenerator from "./DailyGenerator";
 
 export const metadata: Metadata = {
-  title: "El Pulso / Generador de imágenes",
+  title: "El Pulso / Tools",
   description: "Genera los thumbnails y el resumen diario de El Pulso listos para publicar.",
   robots: { index: false },
 };
 
-export default function PulsoThumbPage() {
+export default function PulsoToolsPage() {
   return (
-    <div className="mx-auto flex w-full max-w-[1200px] flex-col gap-20 px-4 py-10 md:px-10 md:py-16">
+    <ContentGrid className="flex flex-col gap-20 pb-24">
+      <div className="flex flex-col gap-4 pt-6">
+        <BrandTabs />
+        <div className="flex items-center gap-2 flex-wrap">
+          <h1 className="text-[48px] font-bold leading-none text-[#1d1d1d]">Pulso</h1>
+          <p className="text-[21px] text-[#6e6e73]">
+            / <span className="text-[#1d1d1d]">Tools</span>
+          </p>
+        </div>
+      </div>
+
       <section className="flex flex-col gap-8">
         <header className="flex flex-col gap-2">
-          <h1 className="text-[40px] leading-[1.1] md:text-[56px]">Generador de thumbnails</h1>
+          <h2 className="text-[40px] leading-[1.1] md:text-[56px]">Generador de thumbnails</h2>
           <p className="max-w-[640px] text-[18px] leading-[1.4] text-black/60">
             Escribe el título, elige el estilo y descarga el PNG (1600 × 900). Tipografía, colores y posiciones salen
             del template de Figma.
@@ -31,6 +43,6 @@ export default function PulsoThumbPage() {
         </header>
         <DailyGenerator />
       </section>
-    </div>
+    </ContentGrid>
   );
 }
