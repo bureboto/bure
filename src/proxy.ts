@@ -19,7 +19,11 @@ const DESIGN_PATHS = [
   "/robopets",
   "/elpulsodelasdivisas",
   "/pulso",
+  "/reto",
 ];
+const MAIN_HOSTS = ["bure.art", "www.bure.art"];
+/** Paths that live on design.bure.art; the main domain redirects there. */
+const MOVED_TO_DESIGN = ["/reto"];
 
 export function proxy(request: NextRequest) {
   const hostname = request.headers.get("host") ?? "";
@@ -27,11 +31,19 @@ export function proxy(request: NextRequest) {
     (host) => hostname === host || hostname.startsWith(`${host}:`)
   );
 
+  const { pathname } = request.nextUrl;
+
   if (!isDesignHost) {
+    const isMainHost = MAIN_HOSTS.includes(hostname);
+    if (isMainHost && MOVED_TO_DESIGN.some((path) => pathname === path || pathname.startsWith(`${path}/`))) {
+      const url = request.nextUrl.clone();
+      url.host = "design.bure.art";
+      url.port = "";
+      url.protocol = "https:";
+      return NextResponse.redirect(url, 308);
+    }
     return NextResponse.next();
   }
-
-  const { pathname } = request.nextUrl;
 
   if (pathname === "/") {
     return NextResponse.redirect(new URL("/home", request.url));
