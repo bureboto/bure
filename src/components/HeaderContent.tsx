@@ -13,7 +13,7 @@ const navLinks = [
 ];
 
 /** Client proposal pages (e.g. /gane): header keeps only logo, nav and language; links open in a new tab so the proposal stays open. */
-const PROPOSAL_PATHS = ["/gane"];
+const PROPOSAL_PATHS = ["/gane", "/reto"];
 
 function NavLinks({ className = "", newTab = false }: { className?: string; newTab?: boolean }) {
   return (
