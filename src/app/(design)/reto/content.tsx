@@ -3,7 +3,6 @@
 import type { ReactNode } from "react";
 import ContentGrid from "@/components/ContentGrid";
 import ProjectCard from "@/components/ProjectCard";
-import { HeroIntro, HeroLead } from "@/components/caseStudy/Hero";
 import {
   JumboTitle,
   Subtitle24,
@@ -36,7 +35,7 @@ type Copy = {
   proposal: string;
   date: string;
   lead: string;
-  intro: string;
+  touchpoint: string;
   scope: string;
   deliverablesLabel: string;
   phases: Phase[];
@@ -56,9 +55,8 @@ const copy: Record<"es" | "en", Copy> = {
   es: {
     proposal: "Propuesta",
     date: "17 de diciembre de 2026",
-    lead: "Demos a Reto una sola marca, para que todos sus productos se lean como parte de lo mismo.",
-    intro:
-      "Empezamos con un refresh de marca y, sobre esa base, ordenamos la arquitectura de información de sus sitios, definimos las bases del brand kit y construimos un UI kit común. Cada semana tendremos un touch point para revisar avances, resolver dudas y recibir retroalimentación.",
+    lead: "Demos a Reto consistencia de marca, para que todos sus productos se lean como parte de lo mismo.",
+    touchpoint: "Cada semana tendremos un touch point para revisar avances, resolver dudas y recibir retroalimentación.",
     scope: "Alcance",
     deliverablesLabel: "Entregables: ",
     phases: [
@@ -157,9 +155,8 @@ const copy: Record<"es" | "en", Copy> = {
   en: {
     proposal: "Proposal",
     date: "December 17, 2026",
-    lead: "Let's give Reto one brand, so all its products read as part of the same thing.",
-    intro:
-      "We start with a brand refresh and, on that foundation, organize the information architecture of its sites, define the brand kit basics and build a shared UI kit. Each week we'll have a touch point to review progress, answer questions and gather feedback.",
+    lead: "Let's give Reto brand consistency, so all its products read as part of the same thing.",
+    touchpoint: "Each week we'll have a touch point to review progress, answer questions and gather feedback.",
     scope: "Scope",
     deliverablesLabel: "Deliverables: ",
     phases: [
@@ -298,19 +295,50 @@ export default function RetoContent() {
         </p>
       </div>
 
-      {/* Hero */}
-      <div className="flex flex-col gap-10 py-10 md:flex-row md:gap-20">
-        <div className="flex flex-1 flex-col gap-6">
-          <HeroIntro>
-            <HeroLead>
+      {/* Hero (Figma "Hero", node 3805:6792): lead, phase timeline, touch-point note */}
+      <div className="flex flex-col gap-6 py-10">
+        <div className="flex flex-col gap-10 md:flex-row md:gap-20">
+          <div className="flex-1 pb-4">
+            <p className="text-[28px] text-[#111]">
               <LangText>{t.lead}</LangText>
-            </HeroLead>
-            <BodyText>
-              <LangText line={1}>{t.intro}</LangText>
-            </BodyText>
-          </HeroIntro>
+            </p>
+          </div>
+          <div className="hidden flex-1 md:block" />
         </div>
-        <div className="hidden flex-1 md:block" />
+
+        <ol className="flex flex-col gap-6 md:flex-row md:gap-0">
+          {t.phases.map((phase, i) => (
+            <li key={phase.number} className="flex flex-1 flex-col gap-2">
+              <div className="flex items-center">
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img src="/design/reto/timeline-dot.svg" alt="" width={20} height={20} className="shrink-0" />
+                {i < t.phases.length - 1 && (
+                  // eslint-disable-next-line @next/next/no-img-element
+                  <img src="/design/reto/timeline-line.svg" alt="" className="hidden h-px flex-1 md:block" />
+                )}
+              </div>
+              <div className="flex flex-col gap-[10px] md:pr-6">
+                <p className="text-[21px] text-[#1d1d1d]">
+                  <LangText line={i}>{phase.title}</LangText>
+                </p>
+                <p className="text-[16px] leading-[18.5px] tracking-[0.16px] text-[#6e6e73]">
+                  <LangText line={i} col={1}>
+                    {phase.focus}
+                  </LangText>
+                </p>
+              </div>
+            </li>
+          ))}
+        </ol>
+
+        <div className="flex flex-col gap-10 md:flex-row md:gap-20">
+          <div className="flex-1 pb-4">
+            <BodyText className="leading-[18.5px]">
+              <LangText line={1}>{t.touchpoint}</LangText>
+            </BodyText>
+          </div>
+          <div className="hidden flex-1 md:block" />
+        </div>
       </div>
 
       <Section title={t.scope}>
