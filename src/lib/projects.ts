@@ -36,7 +36,7 @@ export const projects: Project[] = [
   },
   {
     href: "/project5",
-    name: "El Prado",
+    name: "El Prado rebrand",
     client: "El Prado",
     date: "2026",
     cover: "/design/prado/1_Cover_Prado.jpg",
@@ -48,7 +48,7 @@ export const projects: Project[] = [
   },
   {
     href: "/projects/bando",
-    name: "Bando",
+    name: "Bando app",
     client: "Bando",
     date: "2026",
     cover: "/design/bando/Product/Final-1.jpg",
@@ -60,7 +60,8 @@ export const projects: Project[] = [
   },
   {
     href: "/project3",
-    name: "Espacio",
+    name: "Espacio rebrand",
+    client: "Espacio",
     date: "2026",
     cover: "/design/espacio/4_Cover_Espacio.mp4",
     description: {
@@ -83,7 +84,8 @@ export const projects: Project[] = [
   },
   {
     href: "/project11",
-    name: "IDF – Inversionista del Futuro",
+    name: "Inversionista del Futuro",
+    client: "Espacio",
     date: "2025",
     cover: "/design/idf/9_IDF.jpg",
     description: {
@@ -95,6 +97,7 @@ export const projects: Project[] = [
   {
     href: "/project12",
     name: "The Base Night Show",
+    client: "Espacio, Base",
     date: "2025",
     cover: "/design/base/0_Cover_BNS.jpg",
     description: {
@@ -129,7 +132,8 @@ export const projects: Project[] = [
   },
   {
     href: "/robopets",
-    name: "Robotos",
+    name: "Robopets",
+    client: "Robotos",
     date: "2021",
     cover: "/design/robotos/0_Cover_Robotos.jpg",
     description: {
